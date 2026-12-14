@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { useParams, Link } from "react-router-dom";
 import { useShop } from "../context/ShopezContext";
 import { formatPrice, renderStars, resolveImagePath } from "../utils/helper";
+import ProductCard from "../components/ProductCard";
 
 export default function ProductDetails() {
   const { id } = useParams();
