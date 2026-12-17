@@ -80,7 +80,7 @@ export default function ProductDetails() {
               </div>
               <button className="btn-primary" onClick={handleAdd}>Add to Cart</button>
               <button className="btn-outline" onClick={() => toggleWishlist(product.id)}>
-                {isWishlisted ? "♥ Wishlisted" : "♡ Wishlist"}
+                {isWishlisted ? "♥ Wishlist" : "♡ Wishlist"}
               </button>
             </div>
           )}
