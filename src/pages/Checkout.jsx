@@ -26,7 +26,7 @@ export default function Checkout() {
         <div className="confirm-box">
           <span className="pill">Order Confirmed</span>
           <h2>Thank You, {confirmedOrder.customer.name}!</h2>
-          <p><strong>Order Reference:</strong> {confirmedOrder.id}</p>
+          <p><strong>Order ID:</strong> {confirmedOrder.id}</p>
           <p><strong>Total Paid:</strong> {formatPrice(confirmedOrder.totals.grandTotal)}</p>
           <div className="confirm-actions">
             <Link to="/orders" className="btn-primary">View Order History</Link>
