@@ -111,24 +111,13 @@ export default function Checkout() {
           </div>
 
           <div className="form-group">
-            <label>Shipping Method</label>
-            <select
-              value={form.shippingMethod}
-              onChange={(e) => setForm({ ...form, shippingMethod: e.target.value })}
-            >
-              <option>Standard Delivery (3–5 Days)</option>
-              <option>Express Delivery (1–2 Days)</option>
-            </select>
-          </div>
-
-          <div className="form-group">
-            <label>Payment Method (Demo Only — Do Not Enter Real Card Details)</label>
+            <label>Payment Method </label>
             <select
               value={form.paymentMethod}
               onChange={(e) => setForm({ ...form, paymentMethod: e.target.value })}
             >
-              <option>Cash on Delivery (Simulated)</option>
-              <option>Mock Card Payment (Demo)</option>
+              <option>Cash on Delivery</option>
+              <option>Mock Card Payment</option>
             </select>
           </div>
 
